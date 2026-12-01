@@ -1,6 +1,11 @@
 public class Main {
-
-     public static void main (String[] args) {
-          System.out.println(LawOfSines.lawOS_SSA_PossibleTriangleCount(15, 10, 30));
+     public static void main (String[] args) throws ImpossibleTriangle {
+          try {
+               Triangle triangle = new Triangle(100,100,100,0,0,0);
+               
+               System.out.println(TriangleCalculator.getCase(triangle));
+          } catch(ImpossibleTriangle e) {
+               e.printStackTrace();
+          }
      }    
 }

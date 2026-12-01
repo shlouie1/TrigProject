@@ -46,6 +46,15 @@ public class BasicMethods {
           return sqrtVal; 
      }
 
+     public static int anglesZeroCount{
+          int zeroCount = 0;
+
+          if (angleA == 0) zeroCount++;
+          if (angleB == 0) zeroCount++;
+          if (angleB == 0) zeroCount++;
+          
+          return zeroCount;
+     }
 
 
      //Basic sin, cos, and tan values, unused now

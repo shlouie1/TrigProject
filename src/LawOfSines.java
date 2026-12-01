@@ -88,8 +88,11 @@ public class LawOfSines {
 
      }
 
-     public static double lawOS_SSA_SideCLen (double sideA, double sideB, double angleA) {
-          System.out.println("");
-          return 0;
-     }
+     public static double lawOS_SSA_AngleX (double sideA, double sideB, double angleA) {
+          double sinOfB = (sideB * Math.sin(BasicMethods.degreesToRad(angleA)) / sideA);
+          double angleB = BasicMethods.arcSin(sinOfB);
+          double angleX = 180 - angleB - angleA;
+
+          return angleX;
+    }
 }
